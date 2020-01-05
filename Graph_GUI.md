@@ -1,8 +1,9 @@
 # Graph_GUI
 uses StdDraw in order to draw 
 ## Variables(static)
-graph LastGraph - used to save the last graph that was drawn.
-int mc - saves the Mode count of LastGraph.
+**graph LastGraph** - used to save the last graph that was drawn.
+
+**int mc** - saves the Mode count of LastGraph.
 
 ## Methods
 ### void save(filename)
