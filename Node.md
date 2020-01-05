@@ -7,7 +7,7 @@ represents a vertex in the graph.
 
 **Point3D location** - represents the location of the vertex in 3D for drawing later on. 
 
-**double weigh** - a value assigned for each node for specific algorithms (usually for algorithms which nodes have weights).
+**double weight** - a value assigned for each node for specific algorithms (usually for algorithms which nodes have weights).
 
 **String info** - a String assigned for each node for specific algorithms.
 
