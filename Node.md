@@ -21,6 +21,6 @@ represents a vertex on the graph.
 ## Methods
 constructor (empty and copy)
 
-gete set for every variable
+get and set for every variable
 
 add and remove edge to node given the node key
