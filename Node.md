@@ -1,4 +1,4 @@
-represents a vertex in the graph.
+represents a vertex on the graph.
 
 ## Variables
 **HashMap<Integer,edge_data> edgeMap** - represents every edge coming out from this node.
