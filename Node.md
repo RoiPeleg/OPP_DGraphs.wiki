@@ -3,7 +3,7 @@ represents a vertex on the graph.
 ## Variables
 **HashMap<Integer,edge_data> edgeMap** - represents every edge coming out from this node.
 
-**int numofEdges** - number of edges
+**int numofEdges** - number of edge coming out from this node
 
 **int key** - a decimal number of the node used as the node name and a key for the mapper.
 
