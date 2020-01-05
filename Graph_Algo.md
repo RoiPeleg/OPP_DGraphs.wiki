@@ -1,3 +1,7 @@
+
+## Variables
+**graph graph** -  the graph this class sets it's operations on it
+## Methods
 ### void init(graph g)
 gets a graph for initiation, sets it's core of operations on it.
 
