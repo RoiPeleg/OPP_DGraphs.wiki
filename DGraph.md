@@ -11,4 +11,16 @@ constructor (empty and copy)
 
 get and set for every variable
 
-# getNode(int key) get a node given it's key
+### node_data getNode(int key)
+return a node given it's key. if doesn't exist returns null.
+
+### node_data getNode(int src, int dest)
+return en edge given it source's key and it destination's key. if doesn't exist returns null
+
+### void addNode(node_data n)
+get a node given it's key
+
+### void void connect(int src, int dest, double w) 
+get a node given it's key
+
+
