@@ -1,6 +1,8 @@
 represents a vertex in the graph.
 
 ## Variables
+**HashMap<Integer,edge_data> edgeMap** - represents every edge coming out from this node.
+
 **int numofEdges** - number of edges
 
 **int key** - a decimal number of the node used as the node name and a key for the mapper.
@@ -12,6 +14,8 @@ represents a vertex in the graph.
 **String info** - a String assigned for each node for specific algorithms.
 
 **int tag** - a value assigned for each node for marking nodes for algorithms and drawing (color).
+
+
 
 
 ## Methods
