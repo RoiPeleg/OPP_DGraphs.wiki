@@ -11,3 +11,4 @@ constructor (empty and copy)
 
 get and set for every variable
 
+# getNode(int key) get a node given it's key
