@@ -1,6 +1,6 @@
 represents a vertex in the graph.
 
-## variables
+## Variables
 **int numofEdges** - number of edges
 
 **int key** - a decimal number of the node used as the node name and a key for the mapper.
@@ -14,7 +14,7 @@ represents a vertex in the graph.
 **int tag** - a value assigned for each node for marking nodes for algorithms and drawing (color).
 
 
-## functions 
+## Methods
 constructor (empty and copy)
 
 gete set for every variable
