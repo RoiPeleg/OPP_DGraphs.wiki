@@ -1,4 +1,6 @@
 
+this class perform set of graph's theory operation on a graph.
+
 ## Variables
 **graph graph** -  the graph this class sets it's operations on it
 ## Methods
